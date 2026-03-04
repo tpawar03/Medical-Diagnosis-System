@@ -12,8 +12,6 @@ This is the **FastAPI-based backend** for the **Medical Diagnosis Application**,
 | **Report Upload / Doctor Diagnosis View** | ![Upload Screenshot](/assets/patientDashboard.png)  |
 | **Doctor Diagnosis View**                 | ![Diagnosis Screenshot](/assets/doctorDahboard.png) |
 
-📄 **Sample PDF Report:** [Download Here](/assets/sample-report.pdf)
-
 📄 **Project Report:** [Download Here](/assets/ProjectReport.pdf)
 
 ---
